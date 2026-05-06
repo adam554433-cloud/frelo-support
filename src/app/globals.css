@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brown: #1b0d02;
+    --cream: #e5d5bf;
+    --cream-light: #fffaf3;
+    --gold: #b9923b;
+    --gold-dark: #9f7925;
+    --gold-light: #fff79a;
+    --shadow-gold: #84600b;
+  }
+
+  html {
+    font-family: "Afacad", system-ui, sans-serif;
+    background-color: var(--cream-light);
+    color: var(--brown);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 700;
+    font-variation-settings: "SOFT" 0, "WONK" 1;
+  }
+}
+
+@layer components {
+  .fp-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(160deg, #fff79a 0%, #b9923b 55%, #9f7925 100%);
+    border-radius: 9999px;
+    padding: 12px 28px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    font-family: "Fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 0, "WONK" 1;
+    font-weight: 700;
+    font-size: 18px;
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+    box-shadow: #84600b 2px 3px 0px 0px, rgba(0, 0, 0, 0.2) 0px 6px 20px;
+    white-space: nowrap;
+  }
+
+  .fp-cta:active {
+    transform: translate(2px, 3px);
+    box-shadow: none;
+  }
+
+  .fp-eyebrow {
+    font-family: "Afacad", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+}
